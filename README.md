@@ -12,7 +12,25 @@ Runs entirely on local hardware via [Ollama](https://ollama.com). No data — te
 - **Runs AI-generated code safely** inside an isolated Docker container with `--network none`, so generated code executes with zero network access and zero risk to the host machine.
 - **Produces real deliverables** — a downloadable `.docx` approval note, not just chat text.
 
-## Architecture
+## Application Screenshots
+
+**Scanned inspection report → OCR extraction → RAG-grounded approval note draft**
+![Scanned Report OCR](screenshots/Sample_Report_and_Scanned_Report_OCR.png)
+
+*Full working walkthrough (extraction → complete drafted note → download button):* [View PDF](screenshots/Scanned_Report_OCR_and_Approval_Working.pdf)
+
+**Coding task — generated code executed and verified inside a network-isolated Docker sandbox**
+![Sandbox Verified Output](screenshots/Coding_Task_Sandbox_Verified_Output.png)
+
+**Local knowledge base — SOP added for RAG grounding**
+![Knowledge Base SOP](screenshots/Knowledge_Base_SOP_Added.png)
+
+**General reasoning task with model auto-routing**
+![Reasoning Task Routing](screenshots/Reasoning_Task_Model_Routing.png)
+
+**Sample generated deliverable:** [Download approval_note.docx](screenshots/approval_note.docx)
+
+
 ## Architecture
 
 ```
