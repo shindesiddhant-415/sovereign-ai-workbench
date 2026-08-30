@@ -11,6 +11,7 @@ Runs entirely on local hardware via [Ollama](https://ollama.com). No data — te
 - **Grounds its answers in internal knowledge** — a local vector database (ChromaDB) stores organizational SOPs, and relevant ones are automatically retrieved and injected into the model's context (RAG).
 - **Runs AI-generated code safely** inside an isolated Docker container with `--network none`, so generated code executes with zero network access and zero risk to the host machine.
 - **Produces real deliverables** — a downloadable `.docx` approval note, not just chat text.
+
 ## Application Screenshots
 
 - **Scanned inspection report → OCR extraction → RAG-grounded approval note draft**
@@ -84,7 +85,7 @@ ollama pull qwen2.5:3b-instruct
 ollama pull qwen2.5-coder:1.5b
 
 # 2. Install Python dependencies
-pip install requests streamlit pytesseract pillow python-docx chromadb
+pip install -r requirements.txt
 
 # 3. Update the Tesseract path in app_full.py if needed
 #    (default: C:\Program Files\Tesseract-OCR\tesseract.exe)
