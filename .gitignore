@@ -1,0 +1,7 @@
+poppler-26.02.0/
+chroma_db/
+generated_task.py
+approval_note.docx
+__pycache__/
+*.pyc
+*.pyo

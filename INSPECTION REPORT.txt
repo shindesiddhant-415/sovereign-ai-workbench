@@ -1,0 +1,11 @@
+INSPECTION REPORT - UNIT 4 HEAT EXCHANGER
+Date: 12-Aug-2026
+Inspector: R. Kumar
+
+Findings:
+1. Visible corrosion detected on tube bundle inlet, severity: moderate.
+2. Gasket seal at flange joint FJ-12 shows minor leakage.
+3. Insulation on outer shell is degraded in two sections.
+4. No structural cracks observed on shell casing.
+
+Recommendation: Schedule tube bundle cleaning and gasket replacement within 30 days.
